@@ -94,8 +94,6 @@ function nextQuestion() {
     if (currentQuestion) {
         (_a = document.getElementById(String(currentQuestion.id))) === null || _a === void 0 ? void 0 : _a.remove();
     }
-    if (questions.length === 0)
-        return;
     if (currentQuestionPointer + 1 < questions.length) {
         currentQuestionPointer++;
     }
